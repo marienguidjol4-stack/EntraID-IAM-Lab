@@ -1,0 +1,8 @@
+Groupe;Regle
+GRP-DEP-FIN;"(user.department -eq ""FIN"") -and (user.accountEnabled -eq true)"
+GRP-DEP-RH;"(user.department -eq ""RH"") -and (user.accountEnabled -eq true)"
+GRP-DEP-IT;"(user.department -eq ""IT"") -and (user.accountEnabled -eq true)"
+GRP-DEP-VTE;"(user.department -eq ""VTE"") -and (user.accountEnabled -eq true)"
+GRP-DEP-ACH;"(user.department -eq ""ACH"") -and (user.accountEnabled -eq true)"
+GRP-DEP-JUR;"(user.department -eq ""JUR"") -and (user.accountEnabled -eq true)"
+ROLE-Responsable;"(user.jobTitle -startsWith ""Responsable"") -and (user.accountEnabled -eq true)"

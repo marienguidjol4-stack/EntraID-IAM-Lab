@@ -1,0 +1,19 @@
+Groupe;Proprietaire;Type;Note
+GRP-DEP-FIN;sophie.marchand;Entra;Responsable financier
+ACC-ERP-Finance;sophie.marchand;Entra;Responsable financier
+GRP-DEP-RH;julien.moreau;Entra;Responsable RH
+ACC-SIRH-RH;julien.moreau;Entra;Responsable RH
+GRP-DEP-IT;hugo.fontaine;Entra;Responsable IT
+ACC-Outils-IT;hugo.fontaine;Entra;Responsable IT
+GRP-DEP-VTE;mathieu.garnier;Entra;Responsable des ventes
+ACC-CRM-Ventes;mathieu.garnier;Entra;Responsable des ventes
+GRP-DEP-ACH;ines.morel;Entra;Intérim : le responsable achats (antoine.lefebvre) a quitté l'entreprise
+ACC-Achats-Fournisseurs;ines.morel;Entra;Intérim : le responsable achats (antoine.lefebvre) a quitté l'entreprise
+GRP-DEP-JUR;yanis.mercier;Entra;Responsable juridique
+ACC-Contrats-Juridique;yanis.mercier;Entra;Responsable juridique
+ROLE-Responsable;julien.moreau;Entra;Responsable RH
+ACC-Reporting-Direction;sophie.marchand;Entra;Responsable financier
+ROLE-Support-IT;hugo.fontaine;Entra;Responsable IT
+ACC-Helpdesk-IT;hugo.fontaine;Entra;Responsable IT
+PRIV-Admins-IT;hugo.fontaine;Documentaire;Groupe privilégié : aucun propriétaire dans Entra, membres gérés par les administrateurs
+PRIV-BreakGlass;hugo.fontaine;Documentaire;Groupe privilégié : aucun propriétaire dans Entra, membres gérés par les administrateurs
