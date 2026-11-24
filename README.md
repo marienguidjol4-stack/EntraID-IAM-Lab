@@ -138,12 +138,12 @@ Les preuves sont dans [`docs/captures/`](docs/captures/).
 
 | Étape | Captures |
 |---|---|
-| Comptes et groupes | `01-erreur-import-portail`, `02-sortie-script-import`, `03-liste-utilisateurs`, `04-fiche-utilisateur`, `05-sortie-script-groupes`, `06-liste-groupes` |
-| Licence et groupes dynamiques | `S2-licence-essai`, `S2-licences-attribuees`, `S2-conversion-avant`, `S2-conversion-apres` |
-| Scénarios JML | `S2-joiner-apres`, `S2-mover-avant`, `S2-mover-apres`, `S2-leaver-avant`, `S2-leaver-apres`, `S2-leaver-revocation`, `S2-controle-licences` |
-| Rôles et compte d'urgence | `S3-roles-script`, `S3-roles-adm-hugo`, `S3-roles-bg01`, `S3-bg01-methodes`, `S3-bg01-connexion-ca`, `S3-bg01-rapport-seul` |
-| Accès conditionnel | `S3-security-defaults-off`, `S3-ca-politiques-microsoft`, `S3-ca-ms-exclusions`, `S3-CA01-force-auth`, `S3-CA01-mfa-exige`, `S3-CA01-journal-ca`, `S3-CA01-rapport-seul`, `S3-CA01-methode-auth`, `S3-export-json` |
-| Gouvernance des groupes | `S3-proprietaires-script`, `S3-proprietaire-ach`, `S3-tst-supprime` |
+| Comptes et groupes | [01-erreur-import-portail](docs/captures/01-erreur-import-portail.png), [02-sortie-script-import](docs/captures/02-sortie-script-import.png), [03-liste-utilisateurs](docs/captures/03-liste-utilisateurs.png), [04-fiche-utilisateur](docs/captures/04-fiche-utilisateur.png), [05-sortie-script-groupes](docs/captures/05-sortie-script-groupes.png), [06-liste-groupes](docs/captures/06-liste-groupes.png) |
+| Licence et groupes dynamiques | [S2-licences-attribuees](docs/captures/S2-licences-attribuees.png), [S2-conversion-avant](docs/captures/S2-conversion-avant.png) |
+| Scénarios JML | [S2-joiner-apres](docs/captures/S2-joiner-apres.png), [S2-mover-avant](docs/captures/S2-mover-avant.png), [S2-mover-apres](docs/captures/S2-mover-apres.png), [S2-leaver-apres](docs/captures/S2-leaver-apres.png), [S2-leaver-revocation](docs/captures/S2-leaver-revocation.png) |
+| Rôles et compte d'urgence | [S3-roles-script](docs/captures/S3-roles-script.png), [S3-roles-adm-hugo](docs/captures/S3-roles-adm-hugo.png), [S3-roles-bg01](docs/captures/S3-roles-bg01.png), [S3-bg01-methodes](docs/captures/S3-bg01-methodes.png), [S3-bg01-connexion-ca](docs/captures/S3-bg01-connexion-ca.png), [S3-bg01-rapport-seul](docs/captures/S3-bg01-rapport-seul.png) |
+| Accès conditionnel | [S3-security-defaults-off](docs/captures/S3-security-defaults-off.png), [S3-ca-politiques-microsoft](docs/captures/S3-ca-politiques-microsoft.png), [S3-CA01-mfa-exige](docs/captures/S3-CA01-mfa-exige.png), [S3-CA01-journal-ca](docs/captures/S3-CA01-journal-ca.png), [S3-CA01-rapport-seul](docs/captures/S3-CA01-rapport-seul.png), [S3-CA01-methode-auth](docs/captures/S3-CA01-methode-auth.png), [S3-export-json](docs/captures/S3-export-json.png) |
+| Gouvernance des groupes | [S3-proprietaires-script](docs/captures/S3-proprietaires-script.png), [S3-proprietaire-ach](docs/captures/S3-proprietaire-ach.png) |
 
 ## Sources
 
